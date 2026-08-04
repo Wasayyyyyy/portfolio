@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"c:\\\\Users\\\\wasay\\\\OneDrive\\\\Desktop\\\\Ecomm portfolio\\\\\")",
+      "Read(//c/Users/wasay/OneDrive/Desktop/**)"
+    ]
+  }
+}
